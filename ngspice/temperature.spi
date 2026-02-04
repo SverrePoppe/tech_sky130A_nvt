@@ -9,7 +9,7 @@
 
 
 .lib Th
-.option TEMP=125
+.option TEMP=50
 .endl
 
 .lib Tah
