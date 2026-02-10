@@ -78,6 +78,11 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__ff.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/ff/specialized_cells.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/ff/nonfet.spice"
   Kffmm: |
     .param mc_mm_switch=1
     .param mc_pr_switch=0
@@ -110,6 +115,11 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__fs.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/fs/specialized_cells.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/fs/nonfet.spice"
   Kfsmm: |
     .param mc_mm_switch=1
     .param mc_pr_switch=0
@@ -243,6 +253,11 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__sf.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/sf/nonfet.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/sf/specialized_cells.spice"
   Ksfmm: |
     .param mc_mm_switch=1
     .param mc_pr_switch=0
@@ -275,6 +290,14 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__ss.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/ss/nonfet.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/ss/specialized_cells.spice"
+
+
+
   Kssmm: |
     .param mc_mm_switch=1
     .param mc_pr_switch=0
@@ -308,6 +331,12 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
 
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/tt/specialized_cells.spice"
+
+
+
   Kttmm: |
     .param mc_mm_switch=1
     .param mc_pr_switch=0
@@ -319,7 +348,12 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/combined/continuous/parameters_cap_nom.spice"    
     .include "$PDK_ROOT/sky130A/libs.tech/combined/continuous/models_global.spice"    
     .include "$PDK_ROOT/sky130A/libs.tech/combined/continuous/models_fet.spice"
-    .include "$PDK_ROOT/sky130A/libs.tech/combined/continuous/models_diodes.spice"    
+    .include "$PDK_ROOT/sky130A/libs.tech/combined/continuous/models_diodes.spice" 
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/tt/nonfet.spice"   
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.corner.spice"
+
+    .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/tt/specialized_cells.spice"
