@@ -7,7 +7,8 @@ variable:
 
 corner:
   Gt: |
-    *Nothing here
+    + sky130_fd_pr__pfet_01v8__ajunction_mult = 9.9626e-1
+    + sky130_fd_pr__pfet_01v8__pjunction_mult = 1.0009e+0
 
 # Temperature corners
   Tt: |
@@ -330,9 +331,6 @@ corner:
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/all.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/r+c/res_typical__cap_typical__lin.spice"
-
-    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__tt.corner.spice"
-    .include "$PDK_ROOT/sky130A/libs.ref/sky130_fd_pr/spice/sky130_fd_pr__pfet_01v8__mismatch.corner.spice"
     .include "$PDK_ROOT/sky130A/libs.tech/ngspice/corners/tt/specialized_cells.spice"
 
 
