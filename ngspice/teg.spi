@@ -1,0 +1,35 @@
+.lib teg15
+.param TEG=15m
+.endl
+
+.lib teg20
+.param TEG=20m
+.endl
+
+.lib teg30
+.param TEG=30m
+.endl
+
+.lib teg40
+.param TEG=40m
+.endl
+
+.lib teg50
+.param TEG=50m
+.endl
+
+.lib teg60
+.param TEG=60m
+.endl
+
+.lib teg70
+.param TEG=70m
+.endl
+
+.lib teg80
+.param TEG=80m
+.endl
+
+.lib teg90
+.param TEG=90m
+.endl

@@ -55,6 +55,16 @@
 .endl
 
 
+.lib Vel
+.lib "../../../tech/ngspice/supply.spi" Vel
+
+.endl
+
+.lib Vsl
+.lib "../../../tech/ngspice/supply.spi" Vsl
+
+.endl
+
 
 .lib Att
 .lib  "$PDK_ROOT/sky130A/libs.tech/ngspice/sky130.lib.spice" tt

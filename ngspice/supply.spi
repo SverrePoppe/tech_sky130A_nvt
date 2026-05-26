@@ -10,3 +10,17 @@
 .lib Vh
 .param vdd = 0.88 vdda=1.9 vdde = 3.6 vddh = 13.2
 .endl
+
+
+
+.lib Vel
+.param vdd = 0.56 vdda=1.7 vdde = 2.4 vddh = 10.8
+.endl
+
+.lib Vsl
+.param vdd = 0.48 vdda=1.7 vdde = 2.4 vddh = 10.8
+.endl
+
+.lib Vlll
+.param vdd = 0.4 vdda=1.7 vdde = 2.4 vddh = 10.8
+.endl
